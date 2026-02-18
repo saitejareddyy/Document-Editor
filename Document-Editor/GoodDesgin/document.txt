@@ -1,0 +1,5 @@
+Hello, World!
+This is a Documnent Editor. Using SOLID Principles.
+Desgined by: Saiteja Reddy Damma
+
+[Image: path/to/image.jpg]
